@@ -1,18 +1,17 @@
 # Hi, I'm Jakub
 
 ## :seedling: About Me
-* Bioinformatics student at Poznan University of Technology <br>
-* Bachelor in Bioinformatics <br>
-* Currently: Master of Science in Bioinformatics <br>
+# SAP ABAP Developer
+* SAP ABAP Developer
+* Master of Science in Bioinformatics <br>
 
 ## :bulb: Current projects on the way
-* R package for scRNA-seq (focusing on cell type adnotation)
-* Weather and news station connected to Google Calendar (based on RaspberryPi and Waveshare e-ink display)
+* Developing skills in SAP (due to the client's policy, I cannot publish the code)
 
 ## :telescope: Interests outside of the University
 * Automotive enthusiast <br>
 * Photography, especially film photography <br>
-* 3D printing (new to this) <br>
+* 3D printing and design (Fusion360) <br>
   
 ## :computer: I code with</h2>
 
