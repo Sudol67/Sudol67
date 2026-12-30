@@ -6,6 +6,7 @@
 
 ## :bulb: Current projects on the way
 * Developing skills in SAP (due to the client's policy, I cannot publish the code)
+* Stock screener helping with stock picking
 
 ## :telescope: Interests outside of the University
 * Automotive enthusiast <br>
